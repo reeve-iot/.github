@@ -32,7 +32,6 @@ To write a plugin, start at **[reeve-sdk](https://github.com/reeve-iot/reeve-sdk
 - [reeve-sdk](https://github.com/reeve-iot/reeve-sdk) – the plugin SDK: the plugin ABI and contracts, the `reeve-plugindev` tool, the plugin template, the WebAssembly guest SDKs and the TestKit for plugin tests.
 - [reeve-workflow](https://github.com/reeve-iot/reeve-workflow) – workflow-graph engine (NuGet) and editor (npm).
 - [reeve-workloads](https://github.com/reeve-iot/reeve-workloads) – reconciles plugin workloads onto Docker, Kubernetes or hand-applied manifests.
-- [reeve-cluster](https://github.com/reeve-iot/reeve-cluster) – single-replica semantics for a .NET service that runs as several replicas over one PostgreSQL.
 - [reeve-pipeline](https://github.com/reeve-iot/reeve-pipeline) – a pipeline of stages with Up/Down compensation.
 - [reeve-advisory-locks](https://github.com/reeve-iot/reeve-advisory-locks) – typed PostgreSQL advisory locks for Entity Framework Core and Npgsql.
 
