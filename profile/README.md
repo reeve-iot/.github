@@ -15,10 +15,10 @@ To write a plugin, start at **[reeve-sdk](https://github.com/reeve-iot/reeve-sdk
 
 ### Plugins
 
-- [reeve-common-plugins](https://github.com/reeve-iot/reeve-common-plugins) – plugins in .NET: Zigbee2MQTT, Home Assistant MQTT discovery, ESPHome, HomeKit accessories, Android TV, Apple TV, Samsung TV, Google Cast, Sonos, Denon and Marantz, DLNA, ONVIF, RTSP and Reolink cameras, Frigate, UniFi, Home Connect, LG ThinQ, Midea AC, Meross, Broadlink, Bambu Lab, NUT and notification channels.
+- [reeve-common-plugins](https://github.com/reeve-iot/reeve-common-plugins) – plugins in .NET: Zigbee2MQTT, Home Assistant MQTT discovery, ESPHome, HomeKit accessories, Android TV, Apple TV, Samsung TV, Google Cast, Sonos, Denon and Marantz, DLNA, ONVIF, RTSP and Reolink cameras, Frigate, UniFi, Home Connect, LG ThinQ, Midea AC, Meross, Broadlink, Bambu Lab, NUT, C# scripts and notification channels.
 - [reeve-python-plugins](https://github.com/reeve-iot/reeve-python-plugins) – plugins in Python, most of them ports of Home Assistant integrations: Philips Hue, Shelly, WLED, WiZ, BleBox, HomeWizard, FRITZ!Box, LG webOS TV, Roborock and Synology NAS.
 - [reeve-plugin-matter](https://github.com/reeve-iot/reeve-plugin-matter) – add Matter devices over Wi-Fi, Ethernet or Thread and control them locally.
-- [reeve-plugin-z-wave](https://github.com/reeve-iot/reeve-plugin-z-wave) – pair and control Z-Wave devices with a USB Z-Wave controller.
+- [reeve-plugin-z-wave](https://github.com/reeve-iot/reeve-plugin-z-wave) – pair Z-Wave devices with a USB controller, control switches, locks and thermostats, and read sensors.
 - [reeve-plugin-sonoff](https://github.com/reeve-iot/reeve-plugin-sonoff) – control Sonoff and other eWeLink devices over the local network.
 - [reeve-plugin-kasa](https://github.com/reeve-iot/reeve-plugin-kasa) – control TP-Link Kasa plugs, switches, lights and hubs over the local network.
 - [reeve-plugin-tapo](https://github.com/reeve-iot/reeve-plugin-tapo) – control TP-Link Tapo plugs, switches, lights and hubs over the local network.
